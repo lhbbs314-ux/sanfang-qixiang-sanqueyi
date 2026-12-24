@@ -1,3 +1,8 @@
+// Sanfang Qixiang: Three Missing One — a Fuzhou lane open-world game.
+// Roam the old town, collect twelve golden jin mahjong tiles, recruit three
+// players at the landmarks, then start the game at Haipi Mahjong House.
+// This entrypoint copies game/ and screenshots/ to the output directory and
+// writes dossier.json with the vendored make.fun library, as the kit asks.
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
