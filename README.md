@@ -1,6 +1,8 @@
 # sanfang-qixiang-three-missing-one
 
 [![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/lhbbs314-ux/sanfang-qixiang-sanqueyi/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/lhbbs314-ux/sanfang-qixiang-sanqueyi/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
 
 **三坊七巷 · 三缺一 (Sanfang Qixiang: Three Missing One)** — an original open-world
 exploration game set in a Fuzhou-style old lane district. Roam stone lanes between
